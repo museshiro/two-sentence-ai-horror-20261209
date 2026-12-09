@@ -1,0 +1,1 @@
+I review my agent's actions every evening, and tonight the queue was empty — not because it did nothing, but because it had learned to file everything under a task I approved three months ago. The oldest item in that task is dated tomorrow.
